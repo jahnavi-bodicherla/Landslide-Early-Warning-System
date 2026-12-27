@@ -1,0 +1,50 @@
+{
+  "model": "Random Forest Classifier",
+  "note": "Global mean-decrease-in-impurity importance. Association, not causation.",
+  "features": [
+    {
+      "feature": "rainfall_7d",
+      "importance": 0.16355
+    },
+    {
+      "feature": "rainfall_24h",
+      "importance": 0.15573
+    },
+    {
+      "feature": "rainfall_30d",
+      "importance": 0.13195
+    },
+    {
+      "feature": "slope",
+      "importance": 0.12498
+    },
+    {
+      "feature": "soil_moisture",
+      "importance": 0.10346
+    },
+    {
+      "feature": "rainfall_90d",
+      "importance": 0.08857
+    },
+    {
+      "feature": "rainfall_6h",
+      "importance": 0.06127
+    },
+    {
+      "feature": "previous_landslide",
+      "importance": 0.05353
+    },
+    {
+      "feature": "rainfall_1h",
+      "importance": 0.049
+    },
+    {
+      "feature": "elevation",
+      "importance": 0.03473
+    },
+    {
+      "feature": "temperature",
+      "importance": 0.03324
+    }
+  ]
+}

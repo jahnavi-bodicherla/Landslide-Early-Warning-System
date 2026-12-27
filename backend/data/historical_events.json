@@ -1,0 +1,93 @@
+{
+  "_note": "Demonstration data. The events listed are landslide/slope-failure episodes in the NER that were widely reported in public news coverage, included here so the events view is grounded in the real hazard history of the region. Rainfall figures are INDICATIVE prototype values used for the demonstration and are not measurements from any official gauge. Casualty and damage figures are deliberately not reproduced. Replace this file with an authoritative inventory (for example the Geological Survey of India landslide inventory or NASA's open COOLR catalogue) before any operational use.",
+  "events": [
+    {
+      "id": "EV-2022-06-30-MN",
+      "date": "2022-06-30",
+      "location": "Tupul, Noney district",
+      "state": "Manipur",
+      "nearest_monitoring_point": "MN-01",
+      "severity": "SEVERE",
+      "trigger": "Prolonged pre-monsoon rainfall on a modified hill slope",
+      "rainfall_conditions_indicative": {"rainfall_24h": 165, "rainfall_7d": 480},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2024-05-28-MZ",
+      "date": "2024-05-28",
+      "location": "Aizawl and surrounding hill slopes",
+      "state": "Mizoram",
+      "nearest_monitoring_point": "MZ-01",
+      "severity": "SEVERE",
+      "trigger": "Heavy rainfall associated with a landfalling cyclonic storm",
+      "rainfall_conditions_indicative": {"rainfall_24h": 210, "rainfall_7d": 430},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2023-10-04-SK",
+      "date": "2023-10-04",
+      "location": "Teesta valley and NH-10 corridor",
+      "state": "Sikkim",
+      "nearest_monitoring_point": "SK-05",
+      "severity": "SEVERE",
+      "trigger": "Glacial lake outburst flood followed by widespread bank and slope failures",
+      "rainfall_conditions_indicative": {"rainfall_24h": 120, "rainfall_7d": 340},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2024-06-13-SK",
+      "date": "2024-06-13",
+      "location": "NH-10, Singtam-Rangpo stretch",
+      "state": "Sikkim",
+      "nearest_monitoring_point": "SK-05",
+      "severity": "MAJOR",
+      "trigger": "Continuous monsoon rainfall on an already saturated cut slope",
+      "rainfall_conditions_indicative": {"rainfall_24h": 185, "rainfall_7d": 520},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2022-05-15-AS",
+      "date": "2022-05-15",
+      "location": "Haflong and the Lumding-Badarpur rail section",
+      "state": "Assam",
+      "nearest_monitoring_point": "AS-02",
+      "severity": "SEVERE",
+      "trigger": "Extended pre-monsoon rainfall over the Dima Hasao hills",
+      "rainfall_conditions_indicative": {"rainfall_24h": 175, "rainfall_7d": 460},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2023-08-21-ML",
+      "date": "2023-08-21",
+      "location": "Sohra plateau slopes",
+      "state": "Meghalaya",
+      "nearest_monitoring_point": "ML-01",
+      "severity": "MODERATE",
+      "trigger": "Sustained orographic monsoon rainfall",
+      "rainfall_conditions_indicative": {"rainfall_24h": 240, "rainfall_7d": 690},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2021-07-09-AR",
+      "date": "2021-07-09",
+      "location": "Hill road sections, West Kameng",
+      "state": "Arunachal Pradesh",
+      "nearest_monitoring_point": "AR-02",
+      "severity": "MAJOR",
+      "trigger": "Monsoon rainfall on a steep road cutting",
+      "rainfall_conditions_indicative": {"rainfall_24h": 140, "rainfall_7d": 380},
+      "source": "Public news reports (indicative record for demonstration)"
+    },
+    {
+      "id": "EV-2020-08-02-NL",
+      "date": "2020-08-02",
+      "location": "Kohima hill slopes",
+      "state": "Nagaland",
+      "nearest_monitoring_point": "NL-01",
+      "severity": "MODERATE",
+      "trigger": "Heavy rainfall over settlements built on steep cut slopes",
+      "rainfall_conditions_indicative": {"rainfall_24h": 130, "rainfall_7d": 360},
+      "source": "Public news reports (indicative record for demonstration)"
+    }
+  ]
+}
